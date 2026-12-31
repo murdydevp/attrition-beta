@@ -1,0 +1,6 @@
+# Attrition reads this. Change it with Message Players.bat.
+build=
+menu=
+popup=
+popup_id=
+popup_until=
