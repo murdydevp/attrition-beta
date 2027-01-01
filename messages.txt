@@ -3,5 +3,5 @@ build=58
 off=
 menu=New build is out! Get it from builds in the Discord or you will lose access.
 popup=New build is out! Get it from builds in the Discord or you will lose access.
-popup_id=1798845685
-popup_until=1798846285
+popup_id=1798845807
+popup_until=1798846407
