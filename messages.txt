@@ -1,6 +1,7 @@
 # Attrition reads this. Change it with Message Players.bat.
-build=
-menu=
-popup=
-popup_id=
-popup_until=
+build=58
+off=
+menu=New build is out! Get it from builds in the Discord or you will lose access.
+popup=New build is out! Get it from builds in the Discord or you will lose access.
+popup_id=1798845685
+popup_until=1798846285
